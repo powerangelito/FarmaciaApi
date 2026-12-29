@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Farmacia.Domain", "Farmacia.Domain\Farmacia.Domain.csproj", "{1FACFBFA-BEB8-481D-8FAC-A2FACC463BD7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Farmacia.Application", "Farmacia.Application\Farmacia.Application.csproj", "{C41C0F19-DB67-4455-832A-2E9FB5AAEF53}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Farmacia.Infrastructure", "Farmacia.Infrastructure\Farmacia.Infrastructure.csproj", "{B2A17516-9AFA-4818-A157-6372A264E0A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Farmacia.Api", "Farmacia.Api\Farmacia.Api.csproj", "{E969648A-FADD-4C3B-AC54-A6B8412E8ACD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1FACFBFA-BEB8-481D-8FAC-A2FACC463BD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FACFBFA-BEB8-481D-8FAC-A2FACC463BD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FACFBFA-BEB8-481D-8FAC-A2FACC463BD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FACFBFA-BEB8-481D-8FAC-A2FACC463BD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C41C0F19-DB67-4455-832A-2E9FB5AAEF53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C41C0F19-DB67-4455-832A-2E9FB5AAEF53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C41C0F19-DB67-4455-832A-2E9FB5AAEF53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C41C0F19-DB67-4455-832A-2E9FB5AAEF53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2A17516-9AFA-4818-A157-6372A264E0A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2A17516-9AFA-4818-A157-6372A264E0A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2A17516-9AFA-4818-A157-6372A264E0A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2A17516-9AFA-4818-A157-6372A264E0A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E969648A-FADD-4C3B-AC54-A6B8412E8ACD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E969648A-FADD-4C3B-AC54-A6B8412E8ACD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E969648A-FADD-4C3B-AC54-A6B8412E8ACD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E969648A-FADD-4C3B-AC54-A6B8412E8ACD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

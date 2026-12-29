@@ -1,0 +1,32 @@
+{
+  // Use IntelliSense para saber los atributos posibles.
+  // Mantenga el puntero para ver las descripciones de los existentes atributos.
+  // Para más información, visite: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": ".NET Core Launch (Web API)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      // Ruta al ejecutable de tu aplicación
+      "program": "${workspaceFolder}/Farmacia.Api/bin/Debug/net8.0/Farmacia.Api.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Farmacia.Api",
+      "stopAtEntry": false,
+      "console": "internalConsole",
+      "internalConsoleOptions": "openOnSessionStart",
+      // ESTA ES LA PARTE CLAVE:
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_ROOT": "/opt/homebrew/Cellar/dotnet@8/8.0.121/libexec"
+      },
+      "justMyCode": false, // Cambia esto a false para que intente entrar en todo el código
+      "symbolOptions": {
+        "searchPaths": [],
+        "searchMicrosoftSymbolServer": false,
+        "searchNuGetOrgSymbolServer": false
+      }
+    }
+  ]
+}
